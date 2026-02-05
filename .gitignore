@@ -1,0 +1,8 @@
+#node_modules
+node_modules
+
+#.env
+.env
+
+#FX-Trading-App_coollection.json
+FX-Trading-App_coollection.json
